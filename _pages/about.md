@@ -40,6 +40,7 @@ His current research interests lie in Large Language/Multimodal Models, Video Ge
 
 # 🔥 News
 <div class="news-list">
+  <div class="news-item"><span class="news-date">2026.08</span><span class="news-content">🎉 One paper is accepted by AAAI 2027.</span></div>
   <div class="news-item"><span class="news-date">2026.08</span><span class="news-content">🎉 One paper is accepted by EMNLP 2026 Findings.</span></div>
   <div class="news-item"><span class="news-date">2026.06</span><span class="news-content">🎉 Two papers are accepted by ECCV 2026.</span></div>
   <div class="news-item"><span class="news-date">2026.02</span><span class="news-content">🎉 Our <a href="https://arxiv.org/pdf/2511.21083">VIO</a>, FREE-Switch(Findings) are accepted by CVPR 2026.</span></div>
